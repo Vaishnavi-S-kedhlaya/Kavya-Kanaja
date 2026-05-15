@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.KavyaKanaja" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#8B1538</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+</resources>

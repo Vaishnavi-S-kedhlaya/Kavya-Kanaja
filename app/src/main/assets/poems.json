@@ -1,0 +1,22 @@
+{
+  "poems": [
+    {
+      "id": "kv_001",
+      "poet": "ಕುವೆಂಪು",
+      "poetEnglish": "Kuvempu",
+      "era": "Modern Era",
+      "verseKannada": "ಕಾಡು ಬೆಟ್ಟ ಕಲ್ಲು ಗಿಡ ಮರಗಳೆಲ್ಲವೂ\nನಮ್ಮ ಬಂಧುಗಳು ನಮ್ಮ ಮಕ್ಕಳು\nನಮ್ಮ ಬಾಳಿನ ಅರ್ಥವನ್ನು ನಮಗೆ\nಅವು ತಿಳಿಸುತ್ತವೆ ಅಲ್ಲವೆ?",
+      "verseRoman": "Kaadu betta kallu gida maragalellavoo\nNamma bandhugalu namma makkalu\nNamma baalina arthavannu namage\nAvu tilisuttave allave?",
+      "themeTags": ["Nature", "Philosophy", "Ecology"]
+    },
+    {
+      "id": "br_001",
+      "poet": "ಡಿ.ಆರ್. ಬೇೇಂದ್ರೆ",
+      "poetEnglish": "D. R. Bendre",
+      "era": "Navodaya Period",
+      "verseKannada": "ನಾಕು ತಂತಿ ನಾದದಲಿ\nಬಾಳು ಹಾಡುತಿದೆ ಮಧುರವಾಗಿ\nಮನದಾಳದ ಬೆಳಕಿನಲ್ಲಿ\nಕವಿತೆ ಮೂಡಿದೆ ನವವಾಗಿ",
+      "verseRoman": "Naaku tanti naadadali\nBaalu haadutide madhuravaagi\nManadaalada belakinalli\nKavite moodide navavaagi",
+      "themeTags": ["Devotion", "Music", "Life"]
+    }
+  ]
+}

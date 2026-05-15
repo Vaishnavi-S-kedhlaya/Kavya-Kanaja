@@ -1,0 +1,18 @@
+{
+  "poets": [
+    {
+      "id": "poet_kuvempu",
+      "nameKannada": "ಕುವೆಂಪು",
+      "nameEnglish": "Kuvempu",
+      "lifespan": "1904-1994",
+      "biography": "Kuppali Venkatappa Puttappa, known as Kuvempu, was one of Kannada literature's defining modern voices and the first Kannada writer to receive the Jnanpith Award."
+    },
+    {
+      "id": "poet_bendre",
+      "nameKannada": "ಡಿ.ಆರ್. ಬೇೇಂದ್ರೆ",
+      "nameEnglish": "D. R. Bendre",
+      "lifespan": "1896-1981",
+      "biography": "Dattatreya Ramachandra Bendre, remembered as Varakavi, brought musical richness and philosophical depth to modern Kannada poetry."
+    }
+  ]
+}
